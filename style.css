@@ -1,0 +1,77 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    background-color: black;
+
+}
+
+body {
+    overflow-x: hidden;
+}
+
+#main {
+    height: 100%;
+    width: 100%;
+    background: url(https://images.pexels.com/photos/301614/pexels-photo-301614.jpeg);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+
+#side {
+    position: absolute;
+    height: 100%;
+    background-color: rgba(56, 56, 56, 0.333);
+    width: 30%;
+    right: -30%;
+    backdrop-filter: blur(10px);
+    padding: 50px;
+}
+
+#side h4 {
+    text-transform: uppercase;
+    font-size: 3rem;
+    padding: 10px;
+
+
+}
+
+#icons1 {
+    padding: 30px;
+    position: absolute;
+    top: 2%;
+    right: 2%;
+    background-color: rgba(152, 152, 152, 0.367);
+    backdrop-filter: blur(10px);
+    border-radius: 50%;
+}
+
+#icons2 {
+    padding: 30px;
+    position: absolute;
+    top: 2%;
+    right: 6%;
+    background-color: rgba(255, 255, 255, 0.516);
+    backdrop-filter: blur(10px);
+    border-radius: 50%;
+    z-index: 5;
+}
+
+#icons2 i {
+    color: white;
+    pointer-events: none;
+    font-size: 2rem;
+}
+
+#icons1 i {
+    pointer-events: none;
+    font-size: 2rem;
+}
